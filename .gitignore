@@ -1,0 +1,13 @@
+# Microsoft Office temporary files
+~$*
+*.tmp
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
+.vscode/
+
+# Workbooks are distributed through GitHub Releases
+*.xlsx
