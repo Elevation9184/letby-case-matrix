@@ -2,8 +2,15 @@
 
 A source-linked evidential map of the Lucy Letby case: 17 babies, 22 original counts, the alleged mechanisms, the expert evidence and its later history, the judicial outcomes, the post-trial reviews, and the processes still running.
 
-**File:** `Letby_case_overview_<date>.xlsx`
-**Status:** compiled as at the date in the filename. The case is live; rows will age.
+**Current workbook:** `Letby_case_overview.xlsx`  
+**Dated snapshot:** `Letby_case_overview_2026.08.13.xlsx`  
+**Standalone addition:** `Letby_evidence_evolution_2026-08-14.xlsx`
+
+The undated workbook is the current rolling version. The dated file is an unchanged snapshot of the workbook as it stood on 13 August 2026. The standalone file contains only the later **Evidence Evolution** sheet, for readers who want to add it to an earlier copy.
+
+**[Download the latest complete workbook](https://github.com/Elevation9184/letby-case-matrix/releases/latest/download/Letby_case_overview.xlsx)**
+
+**Status:** the case is live; rows will age. Check the date stated inside the workbook before relying on a process update.
 
 ## Why a spreadsheet
 
@@ -21,6 +28,7 @@ Before the evidence can be weighed, it has to be organised. This is an attempt t
 | **Case Matrix** | One row per baby, A–Q. Clinical background, prosecution mechanism, trial expert opinion, publicly documented opinion changes or disputes, verdict and appellate treatment, panel-review provenance, panel conclusion, care/natural-cause factors, current process. Filterable. |
 | **Counts & Verdicts** | The 22-count legal map. Charge, incident date, mechanism as alleged, 2023 outcome, retrial outcome, current status. This is the sheet that keeps convictions, acquittals and unresolved counts distinct. |
 | **Process Timeline** | Procedural milestones from the 2017 police referral to the provisional 2027 inquest listing. Dates are publication or event dates, not weights. |
+| **Evidence Evolution** | A dated register of changes, corrections, omissions, later disclosures and conflicts in the evidential record. It separates the earlier record, later presentation, subsequent development, counter-position, judicial status and provenance. Inclusion records an evolution; it does not establish bad faith or an effect on a verdict. |
 | **Sources & Method** | Every source with type, date, what it supports, and its limitations. Read this sheet before quoting any other. |
 
 ## Analytical vectors
@@ -50,6 +58,8 @@ Each column set answers one question. Collapsing them is how public discussion o
 
 **Expert evidence treated longitudinally.** "What did Dr Evans say?" is too crude a question. The workbook tracks what appeared in reports, what emerged in testimony, what the Court of Appeal recorded, and what he or the defence later said had changed. Opinion changes and disputes have their own column, populated only from publicly documented material — silence is never treated as a revision.
 
+**Evidence evolution kept separate from the case record.** The Case Matrix asks what happened to each baby and how that case was presented and reviewed. The Evidence Evolution sheet asks how particular evidential propositions acquired their later form. It includes court-recorded concessions and departures, institutional corrections, and later reporting based on unpublished records. These categories carry different evidential weight and are labelled accordingly.
+
 **Uncertainty recorded positively.** "Not publicly disclosed" is information. It stops a blank cell being filled with whatever suits the reader's prior view. The panel-review columns are the clearest example: the published report states the method (two independent reviews, a third if opinions differed) but not who reviewed each case or whether any third review occurred. Those cells say so, in amber, rather than pretending to knowledge nobody has.
 
 ## Sourcing
@@ -61,6 +71,7 @@ Known source quirks worth carrying in mind:
 - The merged panel document describes itself as covering "the 17 babies for which Lucy Letby was convicted." She was not convicted in respect of H, J or Q. The Case Matrix corrects this; the source's own framing does not.
 - The panel and its Annex insulin analysis (Chase & Shannon), and the 2026 Frontiers paper on insulin/C-peptide ratios, share authors. The paper is peer-reviewed; it is not an independent line of evidence from the panel.
 - Where the defence has alleged post-trial changes in expert mechanism (C, I, P), the revised reports are not public. The workbook records the allegation and the rebuttal, not a resolution.
+- Several entries in Evidence Evolution rely on reporting about police notes, emails or interview records that have not been published in full. They are identified as such and are not presented as judicial findings.
 
 ## What this is not
 
