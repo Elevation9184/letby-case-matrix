@@ -11,3 +11,5 @@ Desktop.ini
 
 # Workbooks are distributed through GitHub Releases
 *.xlsx
+
+/outputs/
