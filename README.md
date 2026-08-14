@@ -3,8 +3,6 @@
 A source-linked evidential map of the Lucy Letby case: 17 babies, 22 original counts, the alleged mechanisms, the expert evidence and its later history, the judicial outcomes, the post-trial reviews, and the processes still running.
 
 **Current workbook:** `Letby_case_overview.xlsx`  
-**Dated snapshot:** `Letby_case_overview_2026.08.13.xlsx`  
-**Standalone addition:** `Letby_evidence_evolution_2026-08-14.xlsx`
 
 The undated workbook is the current rolling version. The dated file is an unchanged snapshot of the workbook as it stood on 13 August 2026. The standalone file contains only the later **Evidence Evolution** sheet, for readers who want to add it to an earlier copy.
 
